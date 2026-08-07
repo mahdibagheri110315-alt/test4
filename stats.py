@@ -1,1 +1,1 @@
-#stats is important in all thing
+print("stats")
